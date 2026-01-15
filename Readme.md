@@ -28,7 +28,7 @@ Target Encoding (TE) с smoothing=10 — выбран как наиболее у
 Обучены и протестированы:
 
 Линейная регрессия,
-XGBoost,
+XGBoost, CatBoost,
 LightGBM.
 Для каждой модели оценены:
 
